@@ -54,9 +54,6 @@ cd wallet-adapter-demo
   npm install
   ```
 
-- **配置环境变量**:
-  确保 `.env.local` (如果存在) 中配置了正确的 Program ID 或 RPC URL。
-
 - **启动开发服务器**:
   ```bash
   npm run dev
